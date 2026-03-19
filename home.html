@@ -1,0 +1,353 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head>     
+    <meta charset="UTF-8">     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+    <title>Home Page</title>
+    <link rel="stylesheet" href="home.css">
+</head> 
+<body>      
+    <div class="navbar">         
+        <!-- Left side logo and company name -->         
+        <div class="logo">             
+            <img src="logo.png" alt="Saasify Logo">             
+            <div class="company-name">Saasify</div>         
+        </div>          
+        <!-- Middle menu items -->         
+        <div class="menu">             
+            <a href="about.html">About Us</a>             
+            <a href="service.html">Services</a>             
+            <a href="contact.html">Contact</a>         
+        </div>          
+        <!-- Right side Login and Get Started menu items with a vertical line -->         
+        <div class="auth-buttons">             
+            <a href="form.html">Log In</a>             
+            <div class="vertical-line"></div>             
+            <a href="home.html" class="active">Get Started</a>         
+        </div>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div> <!-- Hamburger icon --> 
+    </div>  
+    <!-- Line with bullets below the menu bar -->     
+    <div class="line-with-bullets">         
+        <div class="bullet"></div>         
+        <div class="line"></div>         
+        <div class="bullet" style="background-color: white;"></div> <!-- White bullet on the right -->     
+    </div>
+    <div class="intro-container">
+        <div class="heading">Say Goodbye to Dental Worries,</div>
+        <div class="heading">Achieve a Beautiful <span class="highlight">Smile</span> with Our Expert Care!</div>
+    </div>    
+    <!-- Content Section -->
+    <div class="content">
+        <p>At our dental clinic, we provide top-notch care tailored to your needs. Our team of experienced professionals ensures that you leave with a smile that lasts. From routine checkups to advanced treatments, we are committed to helping you maintain excellent oral health.</p>
+    </div>
+    <!-- Email Input Box with Get Started Button -->
+    <div class="email-container">
+        <input type="email" placeholder="Email address" class="email-input" />
+        <button class="get-started-btn">Get Started</button>
+    </div>
+    <!-- Image Section -->
+    <div class="image-container">
+        <img src="https://media.istockphoto.com/id/1349328691/photo/young-happy-woman-during-dental-procedure-at-dentists-office.jpg?s=612x612&w=0&k=20&c=H0WBvMhyspSX10Xq65AFhF4DoMLzg8wOpqjjupwTWDE=" alt="Dentist Image" class="dentist-image">
+    </div>
+    <!-- Line with bullets below the menu bar -->     
+    <div class="line-with-bullets">         
+        <div class="bullet"></div>         
+        <div class="line"></div>         
+        <div class="bullet"></div>    
+    </div>
+    <!-- Section with symbols and names -->
+    <div class="symbols-container">
+        <div class="symbol-item">
+            <span class="symbol">⚡</span>
+            <span class="text">Boltshift</span>
+        </div>
+        <div class="symbol-item">
+            <span class="symbol">📸</span>
+            <span class="text">Lightbox</span>
+        </div>
+        <div class="symbol-item">
+            <span class="symbol">🪶</span>
+            <span class="text">FeatherDev</span>
+        </div>
+        <div class="symbol-item">
+            <span class="symbol">🌐</span>
+            <span class="text">Spherule</span>
+        </div>
+        <div class="symbol-item">
+            <span class="symbol">💳</span>
+            <span class="text">GlobalBank</span>
+        </div>
+    </div>
+    <!-- Line with bullets below the menu bar -->     
+    <div class="line-with-bullets">         
+        <div class="bullet"></div>         
+        <div class="line"></div>         
+        <div class="bullet"></div>
+    </div>
+    <div class="container">
+        <!-- Left Content Section -->
+        <div class="left-content">
+            <h2>Let's make it easy for all doctors and patients</h2>
+            <p>As a leading dental practice, we aim to simplify healthcare processes. Our innovative approach bridges the gap between doctors and patients, providing a seamless experience with enhanced accessibility and efficiency for both parties.</p>
+            <p>Whether you're a doctor looking for streamlined patient management or a patient seeking better treatment tracking, our platform supports you. Together, we work to create a healthier future for all.</p>
+            <a href="#" class="btn">Get started now</a>
+        </div>
+    
+        <!-- Right Content Section -->
+        <div class="right-content">
+            <div class="right-section">
+                <i class="icon">&#x1F4DD;</i>
+                <h4>Doctor Prescription</h4>
+                <p>Access all your dental prescriptions in one place, ensuring that your prescribed treatments are easy to follow up on and manage.</p>
+            </div>
+            <div class="right-section">
+                <i class="icon">&#x1F4C8;</i>
+                <h4>Medical History</h4>
+                <p>Keep track of your dental visits and treatments with a comprehensive history that is always available when you need it.</p>
+            </div>
+            <div class="right-section">
+                <i class="icon">&#x1F4C6;</i>
+                <h4>Test Report</h4>
+                <p>View, download, and manage your dental test reports all in one place. Stay updated and make informed decisions about your treatment.</p>
+            </div>
+        </div>
+    </div>        
+    <div class="line-with-bullets">         
+        <div class="bullet"></div>         
+        <div class="line"></div>         
+        <div class="bullet"></div>   
+    </div>
+    <div class="platform-section">
+        <div class="platform-heading">
+            <h2>Save time by having everything</h2>
+            <h2>on one platform</h2>
+        </div>
+    
+        <!-- Content and Image Section -->
+        <div class="platform-content">
+            <!-- Left Content -->
+            <div class="platform-left-content">
+                <div class="platform-content-item">
+                    <h4>Book doctor's appointment</h4>
+                    <p>Booking a doctor’s appointment has never been easier. With just a few clicks, you can schedule a consultation with your preferred dentist at a time that fits your schedule. No need to wait for long hours in a crowded waiting room—our platform ensures that you get the attention you need, when you need it. Say goodbye to missed appointments and long phone calls, and enjoy a hassle-free experience.</p>
+                    <hr />
+                </div>
+    
+                <div class="platform-content-item">
+                    <h4>Record all reports and data</h4>
+                    <hr />
+                </div>
+    
+                <div class="platform-content-item">
+                    <h4>Save time and book slots for tests</h4>
+                    <hr />
+                </div>
+    
+                <div class="platform-content-item">
+                    <h4>Access online reports easily</h4>
+                </div>
+            </div>
+    
+            <!-- Right Image Section -->
+            <div class="platform-right-image">
+                <img src="https://lh3.googleusercontent.com/kSnlapw0q58jBW9eJB5mYXgE4iyKPiRTzebGE5y4rfj4h9i85J7JzFNRWGvNbwxsYoEZUaTcTlW-YilESa7JDmcDf9HIpXH3RUqkDkSMqer-LDqA0zIQW6QFPjpYempNAXtNIDzQWdMHdodBpjLBeFM" alt="Platform Image" />
+            </div>
+        </div>
+    </div>
+    <div class="line-with-bullets">
+        <div class="bullet"></div>
+        <div class="line"></div>
+        <div class="big-bullet"></div>
+        <div class="line"></div>
+        <div class="bullet"></div>
+    </div>
+    <div class="new-container">
+        <div class="new-left-side">
+            <img src="https://www.dentistrytoday.com/wp-content/uploads/2022/11/pexels-karolina-grabowska-6627353.jpg" alt="Appointment Image" class="new-appointment-image">
+        </div>
+        <div class="new-right-side">
+            <h2 class="new-heading">Book appointments anywhere, anytime!</h2>
+            <h3 class="new-sub-heading">Book doctors, Medical Services or Diagnostic Centers Anywhere Anytime!</h3>
+            <p class="new-content">
+                Booking your appointments has never been easier. With our platform, you can schedule appointments with doctors, book medical services, or even schedule diagnostic tests right from the comfort of your home. 
+            </p>
+            <p class="new-content">
+                Our platform offers a user-friendly interface that allows you to select your preferred time slot, making healthcare accessible anytime, anywhere.
+            </p>
+        </div>
+    </div>
+    <div class="line-with-bullets">         
+        <div class="bullet"></div>         
+        <div class="line"></div>         
+        <div class="bullet"></div>    
+    </div>
+    <div class="pricing-section">
+        <h2 class="pricing-heading">A simple plan for everyone</h2>
+        <p class="pricing-description">
+            Our simple and easy pricing ensures transparency and clarity, Say goodbye to hidden fees
+        </p>
+        <p class="pricing-description-second-line">
+            and complicated structures - with us, what you see is what you get
+        </p>
+        <div class="pricing-plans">
+            <div class="pricing-plan">
+                <h3 class="plan-heading">Basic</h3>
+                <div class="price">
+                    <span class="price-amount">$9.99</span><span class="price-duration">/month</span>
+                </div>
+                <hr class="plan-divider">
+                <div class="features">
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">All Reports in One Frame</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">5 Doctor Prescription Storage</span>
+                    </div>
+                    <div class="feature off">
+                        <span class="cross-mark"></span>
+                        <span class="feature-text" style="color: #d3dbe2">Multi User Access</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Priority Support</span>
+                    </div>
+                    <div class="feature off">
+                        <span class="cross-mark"></span>
+                        <span class="feature-text" style="color: #d3dbe2">Advanced Security Feature</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Basic Reporting and Analytics</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Automated Reminders</span>
+                    </div>
+                    <div class="feature off">
+                        <span class="cross-mark"></span>
+                        <span class="feature-text" style="color: #d3dbe2">Scalable Storage Option</span>
+                    </div>
+                </div>
+                <button class="btn basic-btn">Get Started Now</button>
+            </div>
+        
+            <div class="pricing-plan">
+                <h3 class="plan-heading">Standard</h3>
+                <div class="price">
+                    <span class="price-amount">$19.99</span><span class="price-duration">/month</span>
+                </div>
+                <hr class="plan-divider">
+                <div class="features">
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">All Reports in One Frame</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">5 Doctor Prescription Storage</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Multi User Access</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Priority Support</span>
+                    </div>
+                    <div class="feature off">
+                        <span class="cross-mark"></span>
+                        <span class="feature-text" style="color: #d3dbe2">Advanced Security Feature</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Basic Reporting and Analytics</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Automated Reminders</span>
+                    </div>
+                    <div class="feature off">
+                        <span class="cross-mark" style="color: #d3dbe2"></span>
+                        <span class="feature-text">Scalable Storage Option</span>
+                    </div>
+                </div>
+                <button class="btn standard-btn">Get Started Now</button>
+            </div>
+        
+            <div class="pricing-plan">
+                <h3 class="plan-heading">Premium</h3>
+                <div class="price">
+                    <span class="price-amount">$29.99</span><span class="price-duration">/month</span>
+                </div>
+                <hr class="plan-divider">
+                <div class="features">
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">All Reports in One Frame</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">5 Doctor Prescription Storage</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Multi user access</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Priority Support</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Advanced Security Feature</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Basic Reporting and Analytics</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Automated Reminders</span>
+                    </div>
+                    <div class="feature">
+                        <span class="tick-mark"></span>
+                        <span class="feature-text">Scalable Storage Option</span>
+                    </div>
+                </div>
+                <button class="btn premium-btn">Get Started Now</button>
+            </div>
+        </div>   
+    </div>
+    <div class="cta-section">
+        <div class="cta-content">
+            <h1 class="cta-heading">hello@saasify.com</h1>
+            <div class="line-with-bullets">         
+                <div class="bullet"></div>         
+                <div class="line"></div>         
+                <div class="bullet"></div>    
+            </div>
+            <h2 class="cta-subheading">Discover a healthier lifestyle!</h2>
+            <p class="cta-text">
+                Are you ready to take control of your health and embark on a transformative journey 
+                towards a happier, healthier you? Look no further!
+            </p>
+            <div class="cta-buttons">
+                <button class="cta-btn get-started">Get Started Now</button>
+                <button class="cta-btn log-in" id="login-btn">Login</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        function toggleMenu() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('open');
+        }
+        document.getElementById('login-btn').addEventListener('click', function() {
+            window.location.href = 'form.html';  // Redirects to form.html
+        });
+    </script>  
+</body> 
+</html>

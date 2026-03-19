@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="service.css">
+    <link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Beginner:wght@400..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body> 
+    <div class="navbar">         
+        <!-- Left side logo and company name -->         
+        <div class="logo">             
+            <img src="logo.png" alt="Saasify Logo">             
+            <div class="company-name">Saasify</div>         
+        </div>          
+        <!-- Middle menu items -->         
+        <div class="menu">             
+            <a href="about.html">About Us</a>             
+            <a href="service.html" class="active">Services</a>             
+            <a href="contact.html">Contact</a>         
+        </div>          
+        <!-- Right side Login and Get Started menu items with a vertical line -->         
+        <div class="auth-buttons">             
+            <a href="form.html">Log In</a>             
+            <div class="vertical-line"></div>             
+            <a href="home.html">Get Started</a>         
+        </div>
+        <div class="menu-icon" onclick="toggleMenu()">&#9776;</div> <!-- Hamburger icon -->
+    </div>  
+    <!-- Line with bullets below the menu bar -->     
+    <div class="line-with-bullets">         
+        <div class="bullet"></div>         
+        <div class="line"></div>         
+        <div class="bullet" style="background-color: white;"></div> <!-- White bullet on the right -->     
+    </div>
+    <section class="services">
+        <div class="services-header">
+            <h1>Our Services</h1>
+            <p>We provide a variety of top-quality dental services to help you achieve and maintain a healthy, beautiful smile. Our expert team uses state-of-the-art equipment and techniques to provide exceptional care tailored to your needs.</p>
+        </div>
+    
+        <div class="services-container">
+            <div class="service-card">
+                <img src="https://blueandgreentomorrow.com/wp-content/uploads/2021/01/shutterstock_1696274311-600x400.jpg" alt="General Dentistry">
+                <div class="service-info">
+                    <h3>General Dentistry</h3>
+                    <p>Comprehensive dental care for all ages. Regular check-ups, cleanings, fillings, and more.</p>
+                    <a href="#" class="btn" onclick="openModal('modal1')">Learn More</a>
+                </div>
+            </div>
+    
+            <div class="service-card">
+                <img src="https://www.sterlingsmilesazle.com/wp-content/uploads/2021/06/2021-07-01-1.jpg" alt="Cosmetic Dentistry">
+                <div class="service-info">
+                    <h3>Cosmetic Dentistry</h3>
+                    <p>Transform your smile with our aesthetic treatments like teeth whitening, veneers, and more.</p>
+                    <a href="#" class="btn" onclick="openModal('modal2')">Learn More</a>
+                </div>
+            </div>
+    
+            <div class="service-card">
+                <img src="https://tauntonorthodontics.com/wp-content/uploads/2020/08/tauntonorthodontics-why-orthodontic-treatment-is-important.png" alt="Orthodontics">
+                <div class="service-info">
+                    <h3>Orthodontics</h3>
+                    <p>Straighten your teeth and improve your bite with braces and clear aligners.</p>
+                    <a href="#" class="btn" onclick="openModal('modal3')">Learn More</a>
+                </div>
+            </div>
+    
+            <div class="service-card">
+                <img src="https://dinahvice-sunrisedental.com/wp-content/uploads/2018/03/AdobeStock_95303225-scaled.jpeg" alt="Emergency Care">
+                <div class="service-info">
+                    <h3>Emergency Dental Care</h3>
+                    <p>Immediate relief for dental emergencies such as tooth pain, broken teeth, and more.</p>
+                    <a href="#" class="btn" onclick="openModal('modal4')">Learn More</a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="cta-section">
+            <h2>Need a Consultation?</h2>
+            <p>Contact us today to schedule your appointment and get started on your journey to better oral health.</p>
+            <a href="form.html" class="cta-btn">Book an Appointment</a>
+        </div>
+    
+        <!-- Modals -->
+        <div id="modal1" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('modal1')">&times;</span>
+                <h2>General Dentistry</h2>
+                <p>At our clinic, we offer a wide range of general dentistry services. From routine exams to restorative procedures, we ensure that your teeth remain healthy and strong. Our services include:</p>
+                <ul>
+                    <li>Regular check-ups</li>
+                    <li>Fillings and crowns</li>
+                    <li>Preventive care</li>
+                    <li>And more...</li>
+                </ul>
+            </div>
+        </div>
+    
+        <div id="modal2" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('modal2')">&times;</span>
+                <h2>Cosmetic Dentistry</h2>
+                <p>Transform your smile with cosmetic dental treatments tailored to your needs. We offer:</p>
+                <ul>
+                    <li>Teeth whitening</li>
+                    <li>Porcelain veneers</li>
+                    <li>Bonding and reshaping</li>
+                    <li>And much more...</li>
+                </ul>
+            </div>
+        </div>
+    
+        <div id="modal3" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('modal3')">&times;</span>
+                <h2>Orthodontics</h2>
+                <p>Get the smile you've always wanted with our orthodontic services. We offer:</p>
+                <ul>
+                    <li>Braces (traditional and clear)</li>
+                    <li>Clear aligners</li>
+                    <li>Custom treatment plans</li>
+                </ul>
+            </div>
+        </div>
+    
+        <div id="modal4" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal('modal4')">&times;</span>
+                <h2>Emergency Dental Care</h2>
+                <p>We provide prompt care for any dental emergencies. Our services include:</p>
+                <ul>
+                    <li>Tooth pain relief</li>
+                    <li>Broken teeth repair</li>
+                    <li>And more...</li>
+                </ul>
+            </div>
+        </div>
+    </section>    
+</body>
+<script>
+    function openModal(modalId) {
+    var modal = document.getElementById(modalId);
+    modal.style.display = "block";
+    }
+    
+    function closeModal(modalId) {
+    var modal = document.getElementById(modalId);
+    modal.style.display = "none";
+    }
+    
+    // Close the modal if the user clicks outside the modal content
+    window.onclick = function(event) {
+    var modals = document.querySelectorAll('.modal');
+    modals.forEach(modal => {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    });
+    }
+
+    function toggleMenu() {
+        const navbar = document.querySelector('.navbar');
+        navbar.classList.toggle('open');
+    }
+</script>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Medico Appointment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="form.css">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Varela+Round&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="form-container">
+        <div class="form-wrapper">
+            <h2>Book Your Appointment</h2>
+            <form id="appointment-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact">Contact Number</label>
+                    <input type="tel" id="contact" name="contact" placeholder="Enter your contact number" pattern="^[0-9]{10}$" required>
+                </div>
+                <div class="form-group">
+                    <label for="preferred-date">Preferred Date</label>
+                    <input type="date" id="preferred-date" name="preferred-date" required>
+                    <small id="date-error" class="error-message"></small>
+                </div>
+                <div class="form-group">
+                    <label for="preferred-time">Preferred Time</label>
+                    <input type="time" id="preferred-time" name="preferred-time" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Enter any additional details" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+            <div id="form-feedback"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Dental Medico Clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('appointment-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // Form fields
+    const name = document.getElementById('name').value;
+    const contact = document.getElementById('contact').value;
+    const preferredDate = document.getElementById('preferred-date').value;
+    const preferredTime = document.getElementById('preferred-time').value;
+    const message = document.getElementById('message').value;
+
+    // Validation
+    let valid = true;
+    let feedback = '';
+
+    // Name validation
+    if (name === '') {
+        valid = false;
+        feedback += '<p>Please enter your full name.</p>';
+    }
+
+    // Contact validation (10-digit phone number)
+    const phonePattern = /^[0-9]{10}$/;
+    if (!phonePattern.test(contact)) {
+        valid = false;
+        feedback += '<p>Please enter a valid 10-digit contact number.</p>';
+    }
+
+    // Date validation (no past dates)
+    const today = new Date().toISOString().split('T')[0];
+    if (preferredDate === '') {
+        valid = false;
+        feedback += '<p>Please select a preferred date.</p>';
+    } else if (preferredDate < today) {
+        valid = false;
+        feedback += '<p>Please choose a date that is not in the past.</p>';
+    }
+
+    // Time validation
+    if (preferredTime === '') {
+        valid = false;
+        feedback += '<p>Please select a preferred time.</p>';
+    }
+
+    if (valid) {
+        feedback = '<p style="color: green;">Your appointment request has been successfully submitted!</p>';
+    } else {
+        feedback = '<div style="color: red;">' + feedback + '</div>';
+    }
+
+    document.getElementById('form-feedback').innerHTML = feedback;
+});
+
+    </script>
+</body>
+</html>

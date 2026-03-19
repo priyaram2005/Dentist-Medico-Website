@@ -1,0 +1,447 @@
+/* Reset default styling */         
+* {             
+    margin: 0;             
+    padding: 0;             
+    box-sizing: border-box;         
+}          
+body {             
+    font-family: Arial, sans-serif;             
+    background-image: url("background.png");             
+    background-repeat: no-repeat;             
+    background-size: cover;
+    background-attachment: fixed;  
+}          
+/* Container for the navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 60px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Left side logo and company name */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 35px;
+    margin-left: 90px; /* Default margin for larger screens */
+}
+
+.company-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Middle part for the menu items */
+.menu {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+/* Hamburger menu (mobile view) */
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Ensure hover works correctly */
+.menu a:hover {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+
+/* Right side for the menu items (Login and Get Started) */
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 90px;
+}
+
+/* Vertical line between the menu items */
+.vertical-line {
+    width: 2px;
+    height: 30px;
+    background-color: #080808;
+}
+
+/* Styling for individual links */
+.auth-buttons a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    color: black;
+}
+
+/* Hover and Active Styling for links */
+.menu a:hover,
+.menu a.active {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+.auth-buttons a:hover, 
+.auth-buttons a.active {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+
+/* Styling for the line with bullets */         
+.line-with-bullets {             
+    display: flex;             
+    align-items: center;             
+    justify-content: center;             
+    width: 90%;             
+    margin-left: 5%;         
+}          
+.bullet {             
+    width: 12px;             
+    height: 12px;             
+    background-color: #87CEEB;            
+    border-radius: 50%;             
+    margin: 0 10px;         
+}          
+.line {             
+    flex-grow: 1;             
+    height: 1px;             
+    background: linear-gradient(to right, #87CEEB, white);         
+}
+
+.about-us {
+    margin-top: 10px;
+    padding: 50px 20px;
+    text-align: center;
+    opacity: 0;
+    animation: fadeInUp 1.2s forwards 0.5s;
+}
+
+.about-us h1 {
+    font-size: 36px;
+    color: #008cba;
+    font-family: "Noto Serif", serif;
+}
+
+.about-us p {
+    font-size: 18px;
+    color: #555;
+    margin-top: 20px;
+}
+
+.about-img img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 30px;
+    animation: zoomIn 1s ease-in-out;
+} 
+
+.our-team {
+    background-color: #e3f2fd;
+    padding: 50px 20px;
+    animation: fadeInUp 1.2s forwards;
+}
+
+.our-team h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #060606;
+    margin-bottom: 30px;
+    font-family: "Noto Serif", serif;
+}
+
+.team-members {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.member {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeInUp 1s forwards;
+}
+
+.member img {
+    width: 100%;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.member h3 {
+    font-size: 22px;
+    color: #008cba;
+    margin-bottom: 10px;
+    font-family: "Exo 2", sans-serif;
+}
+
+.member p {
+    color: #555;
+    font-size: 16px;
+}
+
+.member:hover img {
+    transform: scale(1);
+}
+
+.why-choose-us {
+    padding: 50px 20px;
+    text-align: center;
+    opacity: 0;
+    animation: fadeInUp 1.2s forwards 0.5s;
+}
+
+.why-choose-us h2 {
+    font-size: 32px;
+    color: #060606;
+    margin-bottom: 30px;
+    font-family: "Noto Serif", serif;
+}
+
+.reasons {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.reason {
+    background-color: #f7f7f7;
+    padding: 20px;
+    margin: 15px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeInUp 1s forwards;
+}
+
+.reason img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.reason h3 {
+    font-size: 22px;
+    color: #008cba;
+    margin-bottom: 10px;
+    font-family: "Exo 2", sans-serif;
+}
+
+.reason p {
+    color: #555;
+    font-size: 16px;
+}
+
+.reason:hover img {
+    transform: scale(1);
+}
+
+footer {
+    background-color: #008cba;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+    animation: slideInFooter 1s ease-in-out;
+}
+
+/* Animation Keyframes */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInNav {
+    0% {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes zoomIn {
+    0% {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFooter {
+    0% {
+        transform: translateY(100%);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+/* Mobile and Tablet Responsiveness */
+@media (max-width: 1051px) {
+    .logo img {
+        margin-left: 20px; /* Reduced margin to shift logo left */
+    }
+
+    /* Hide menu items and auth buttons */
+    .menu {
+        display: none;  /* Hide the menu items on smaller screens */
+    }
+
+    .auth-buttons {
+        display: none; /* Hide the auth buttons on smaller screens */
+    }
+
+    /* Show the hamburger icon */
+    .menu-icon {
+        display: block;
+        color: black;
+        position: absolute;
+        right: 20px;
+    }
+}
+
+/* When the hamburger menu is clicked, show the menu and buttons in a vertical stack */
+@media (max-width: 1051px) {
+    .navbar.open {
+        flex-direction: column; 
+        align-items: flex-start; /* Align to the left */
+    }
+
+    .navbar.open .menu,
+    .navbar.open .auth-buttons {
+        display: flex;
+        flex-direction: column; /* Stack menu items vertically */
+        align-items: flex-start; /* Align to the left */
+        gap: 10px; /* Space between items */
+        width: 100%; /* Make sure it takes full width */
+    }
+
+    /* Remove the vertical line in the auth buttons on mobile */
+    .navbar.open .auth-buttons .vertical-line {
+        display: none;
+    }
+
+    /* Optional: Style for the links inside the mobile menu */
+    .navbar.open .menu a {
+        padding: 10px;
+        color: black;
+    }
+    
+    .navbar.open .auth-buttons a {
+        padding: 10px 20px;
+        color: black;
+    }
+}
+
+/* For very small screens (mobile devices) */
+@media (max-width: 600px) {
+    .logo img {
+        height: 30px;  /* Adjust logo size for smaller screens */
+    }
+    
+    .company-name {
+        font-size: 20px; /* Adjust company name font size for smaller screens */
+    }
+    
+    .menu a {
+        font-size: 16px; /* Smaller font size for mobile */
+        padding: 8px;
+    }
+    
+    .auth-buttons a {
+        font-size: 14px; /* Smaller font size for auth buttons */
+        padding: 8px 16px;
+    }
+}
+@media (max-width: 768px) {             
+    .line-with-bullets {                 
+        margin-top: 10px;             
+    }              
+    .bullet {                 
+        width: 12px;
+        height: 12px;             
+    }              
+    .line {                 
+        border-top: 1px dashed #87CEEB;           
+    }         
+}
+
+/* Mobile Styles */
+@media only screen and (max-width: 768px) {
+    .team-members,
+    .reasons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .member,
+    .reason {
+        width: 80%;
+        margin: 20px 0;
+    }
+}

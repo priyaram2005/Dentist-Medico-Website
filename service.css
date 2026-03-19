@@ -1,0 +1,442 @@
+* {             
+    margin: 0;             
+    padding: 0;             
+    box-sizing: border-box;         
+}          
+body {             
+    font-family: Arial, sans-serif;             
+    background-image: url("background.png");             
+    background-repeat: no-repeat;             
+    background-size: cover;
+    background-attachment: fixed;  
+}          
+/* Container for the navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 60px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Left side logo and company name */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 35px;
+    margin-left: 90px; /* Default margin for larger screens */
+}
+
+.company-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Middle part for the menu items */
+.menu {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+/* Hamburger menu (mobile view) */
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Ensure hover works correctly */
+.menu a:hover {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+
+/* Right side for the menu items (Login and Get Started) */
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 90px;
+}
+
+/* Vertical line between the menu items */
+.vertical-line {
+    width: 2px;
+    height: 30px;
+    background-color: #080808;
+}
+
+/* Styling for individual links */
+.auth-buttons a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    color: black;
+}
+
+/* Hover and Active Styling for links */
+.menu a:hover,
+.menu a.active {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+.auth-buttons a:hover, 
+.auth-buttons a.active {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+
+/* Styling for the line with bullets */         
+.line-with-bullets {             
+    display: flex;             
+    align-items: center;             
+    justify-content: center;             
+    width: 90%;             
+    margin-left: 5%;         
+}          
+.bullet {             
+    width: 12px;             
+    height: 12px;             
+    background-color: #87CEEB;            
+    border-radius: 50%;             
+    margin: 0 10px;         
+}          
+.line {             
+    flex-grow: 1;             
+    height: 1px;             
+    background: linear-gradient(to right, #87CEEB, white);         
+}
+
+.services {
+    margin-top: 20px;
+}
+
+h1, h2, h3 {
+    color: #1d3557;
+}
+
+p {
+    color: #666;
+}
+
+/* Services Header */
+.services-header {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #b7dcec;
+    border-bottom: 5px solid #1d3557;
+}
+
+.services-header h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: black;
+    animation: fadeInUp 1s forwards;
+}
+
+.services-header p {
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+    animation: fadeInUp 1s forwards 0.5s;
+}
+
+/* Services Container */
+.services-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.service-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 22%;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(20px);
+    opacity: 0;
+    animation: fadeInUp 1s forwards;
+    transition: transform 0.3s ease-in-out;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease-in-out;
+}
+
+.service-card:hover img {
+    transform: scale(1.05);
+}
+
+.service-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.service-info h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-family: "Exo 2", sans-serif;
+}
+
+.service-info p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.service-info .btn {
+    padding: 10px 20px;
+    background-color: #1b65a1;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.service-info .btn:hover {
+    background-color: #062b5a;
+}
+
+/* CTA Section */
+.cta-section {
+    text-align: center;
+    background-color: #1d3557;
+    color: white;
+    padding: 50px 20px;
+    margin-top: 20px;
+}
+
+.cta-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: rgb(207, 194, 194);
+    animation: fadeInUp 1s forwards;
+}
+
+.cta-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    animation: fadeInUp 1s forwards 0.5s;
+}
+
+.cta-btn {
+    padding: 15px 30px;
+    /* background-color: #e4bc09; */
+    background-color: #FFECC8;
+    color: #1d3557;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.cta-btn:hover {
+    background-color: #ebf0f5;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 60%;
+    max-width: 600px;
+    animation: fadeInUp 1s forwards;
+    font-family: 'Poppins', sans-serif;
+}
+
+.modal-content h2 {
+    color: #1d3557;
+    font-family: "Exo 2", sans-serif;
+}
+
+.modal-content ul {
+    color: #555;
+}
+
+.close {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile and Tablet Responsiveness */
+@media (max-width: 1051px) {
+    .logo img {
+        margin-left: 20px; /* Reduced margin to shift logo left */
+    }
+
+    /* Hide menu items and auth buttons */
+    .menu {
+        display: none;  /* Hide the menu items on smaller screens */
+    }
+
+    .auth-buttons {
+        display: none; /* Hide the auth buttons on smaller screens */
+    }
+
+    /* Show the hamburger icon */
+    .menu-icon {
+        display: block;
+        color: black;
+        position: absolute;
+        right: 20px;
+    }
+}
+
+/* When the hamburger menu is clicked, show the menu and buttons in a vertical stack */
+@media (max-width: 1051px) {
+    .navbar.open {
+        flex-direction: column; 
+        align-items: flex-start; /* Align to the left */
+    }
+
+    .navbar.open .menu,
+    .navbar.open .auth-buttons {
+        display: flex;
+        flex-direction: column; /* Stack menu items vertically */
+        align-items: flex-start; /* Align to the left */
+        gap: 10px; /* Space between items */
+        width: 100%; /* Make sure it takes full width */
+    }
+
+    /* Remove the vertical line in the auth buttons on mobile */
+    .navbar.open .auth-buttons .vertical-line {
+        display: none;
+    }
+
+    /* Optional: Style for the links inside the mobile menu */
+    .navbar.open .menu a {
+        padding: 10px;
+        color: black;
+    }
+    
+    .navbar.open .auth-buttons a {
+        padding: 10px 20px;
+        color: black;
+    }
+}
+
+/* For very small screens (mobile devices) */
+@media (max-width: 600px) {
+    .logo img {
+        height: 30px;  /* Adjust logo size for smaller screens */
+    }
+    
+    .company-name {
+        font-size: 20px; /* Adjust company name font size for smaller screens */
+    }
+    
+    .menu a {
+        font-size: 16px; /* Smaller font size for mobile */
+        padding: 8px;
+    }
+    
+    .auth-buttons a {
+        font-size: 14px; /* Smaller font size for auth buttons */
+        padding: 8px 16px;
+    }
+}
+@media (max-width: 768px) {             
+    .line-with-bullets {                 
+        margin-top: 10px;             
+    }              
+    .bullet {                 
+        width: 12px;
+        height: 12px;             
+    }              
+    .line {                 
+        border-top: 1px dashed #87CEEB;           
+    }         
+}
+/* Mobile Styles */
+@media only screen and (max-width: 768px) {
+    .services-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-card {
+        width: 80%;
+        margin: 20px 0;
+    }
+
+    .cta-section {
+        padding: 40px 20px;
+    }
+
+    .cta-btn {
+        padding: 12px 25px;
+        font-size: 16px;
+    }
+
+    .modal-content {
+        width: 80%;
+    }
+}

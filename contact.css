@@ -1,0 +1,425 @@
+* {             
+    margin: 0;             
+    padding: 0;             
+    box-sizing: border-box;         
+}          
+body {             
+    font-family: Arial, sans-serif;             
+    background-image: url("background.png");             
+    background-repeat: no-repeat;             
+    background-size: cover;
+    background-attachment: fixed;  
+}          
+/* Container for the navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 60px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Left side logo and company name */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 35px;
+    margin-left: 90px; /* Default margin for larger screens */
+}
+
+.company-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Middle part for the menu items */
+.menu {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+/* Hamburger menu (mobile view) */
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Ensure hover works correctly */
+.menu a:hover {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+
+/* Right side for the menu items (Login and Get Started) */
+.auth-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 90px;
+}
+
+/* Vertical line between the menu items */
+.vertical-line {
+    width: 2px;
+    height: 30px;
+    background-color: #080808;
+}
+
+/* Styling for individual links */
+.auth-buttons a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    color: black;
+}
+
+/* Hover and Active Styling for links */
+.menu a:hover,
+.menu a.active {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+.auth-buttons a:hover, 
+.auth-buttons a.active {
+    color: #87CEEB !important;
+    background-color: white !important;
+    border-radius: 15px;
+}
+
+/* Styling for the line with bullets */         
+.line-with-bullets {             
+    display: flex;             
+    align-items: center;             
+    justify-content: center;             
+    width: 90%;             
+    margin-left: 5%;         
+}          
+.bullet {             
+    width: 12px;             
+    height: 12px;             
+    background-color: #87CEEB;            
+    border-radius: 50%;             
+    margin: 0 10px;         
+}          
+.line {             
+    flex-grow: 1;             
+    height: 1px;             
+    background: linear-gradient(to right, #87CEEB, white);         
+}
+
+.form {
+    margin-top: 20px;
+    margin-bottom: 90px;
+    width: 32%;
+    padding: 28px;
+    padding-top: 10px;
+    background: #fff;
+    animation: slideInFromLeft 1s ease-out;
+}
+
+.form h2 {
+    font-size: 30px;
+    color: #333;
+    font-weight: 500;
+    animation: fadeInUp 1s ease-out;
+}
+
+.form .inputBox {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+    animation: fadeIn 2s ease-out;
+}
+
+.form .inputBox input,
+.form .inputBox textarea {
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    resize: none;
+    transition: all 0.3s ease;
+}
+
+.form .inputBox input:focus ~ span,
+.form .inputBox input:valid ~ span,
+.form .inputBox textarea:focus ~ span,
+.form .inputBox textarea:valid ~ span {
+    color: #e91e63;
+    font-size: 12px;
+    transform: translateY(-20px);
+}
+
+.form .inputBox span {
+    position: absolute;
+    left: 0;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color: #666;
+}
+
+.form .inputBox input[type="Submit"] {
+    width: 100px;
+    border-radius: 8px;
+    background: #FFB0B0;
+    color: black;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    font-size: 20px;
+    transition: background 0.3s ease;
+}
+
+.form .inputBox input[type="Submit"]:hover {
+    background: #ec8282;
+}
+
+.contact {
+    margin-top: 10px;
+    min-height: 100vh;
+    padding: 20px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    animation: fadeIn 2s ease-out;
+}
+
+.contact .content {
+    max-width: 800px;
+    text-align: center;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+.content h2 {
+    font-size: 45px;
+    font-weight: 600;
+    color: #070707;
+    animation: fadeInUp 1s ease-out;
+}
+
+.content p {
+    font-size: 18px;
+    font-weight: 300;
+    color: #0c0c0c;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+.container1 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 2s ease-out;
+}
+
+.container1 .contactInfo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    margin-top: -80px;
+    animation: slideInFromRight 1s ease-out;
+}
+
+.container1 .contactInfo .box {
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+    animation: fadeInUp 1s ease-out;
+}
+
+.container1 .contactInfo .box .icon {
+    min-width: 40px;
+    color: black;
+    height: 40px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 22px;
+    transition: all 0.3s ease;
+}
+
+.container1 .contactInfo .box .icon:hover {
+    transform: scale(1.2);
+}
+
+.container1 .contactInfo .box .text {
+    margin-left: 20px;
+    font-size: 16px;
+    color: #0a0a0a;
+    flex-direction: column;
+    font-weight: 300;
+}
+
+.container1 .contactInfo .box .text h3 {
+    font-weight: 700;
+    color: black;
+}
+
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Mobile and Tablet Responsiveness */
+@media (max-width: 1051px) {
+    .logo img {
+        margin-left: 20px; /* Reduced margin to shift logo left */
+    }
+
+    /* Hide menu items and auth buttons */
+    .menu {
+        display: none;  /* Hide the menu items on smaller screens */
+    }
+
+    .auth-buttons {
+        display: none; /* Hide the auth buttons on smaller screens */
+    }
+
+    /* Show the hamburger icon */
+    .menu-icon {
+        display: block;
+        color: black;
+        position: absolute;
+        right: 20px;
+    }
+}
+
+/* When the hamburger menu is clicked, show the menu and buttons in a vertical stack */
+@media (max-width: 1051px) {
+    .navbar.open {
+        flex-direction: column; 
+        align-items: flex-start; /* Align to the left */
+    }
+
+    .navbar.open .menu,
+    .navbar.open .auth-buttons {
+        display: flex;
+        flex-direction: column; /* Stack menu items vertically */
+        align-items: flex-start; /* Align to the left */
+        gap: 10px; /* Space between items */
+        width: 100%; /* Make sure it takes full width */
+    }
+
+    /* Remove the vertical line in the auth buttons on mobile */
+    .navbar.open .auth-buttons .vertical-line {
+        display: none;
+    }
+
+    /* Optional: Style for the links inside the mobile menu */
+    .navbar.open .menu a {
+        padding: 10px;
+        color: black;
+    }
+    
+    .navbar.open .auth-buttons a {
+        padding: 10px 20px;
+        color: black;
+    }
+}
+
+/* For very small screens (mobile devices) */
+@media (max-width: 600px) {
+    .logo img {
+        height: 30px;  /* Adjust logo size for smaller screens */
+    }
+    
+    .company-name {
+        font-size: 20px; /* Adjust company name font size for smaller screens */
+    }
+    
+    .menu a {
+        font-size: 16px; /* Smaller font size for mobile */
+        padding: 8px;
+    }
+    
+    .auth-buttons a {
+        font-size: 14px; /* Smaller font size for auth buttons */
+        padding: 8px 16px;
+    }
+}
+@media (max-width: 768px) {             
+    .line-with-bullets {                 
+        margin-top: 10px;             
+    }              
+    .bullet {                 
+        width: 12px;
+        height: 12px;             
+    }              
+    .line {                 
+        border-top: 1px dashed #87CEEB;           
+    }         
+}
+
+@media (max-width: 860px) {
+    .contact {
+        padding: 50px;
+    }
+
+    .container1 {
+        flex-direction: column;
+    }
+
+    .container1 .contactInfo {
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .form {
+        width: 100%;
+    }
+}
